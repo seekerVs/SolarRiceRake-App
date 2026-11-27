@@ -15,7 +15,7 @@
 ### Electronic Technician  
 <table>
   <tr>
-    <td>Jonel JR Alonte</td>
+    <td>Jonel JR Alonte</td> 
     <td><a href="https://github.com/SeekerVs">SeekerVs</a></td>
   </tr>
 </table>
